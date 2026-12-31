@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean daily task planner to organize tasks by priority and due date.">
+  <title>My Daily Tasks | Task Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Taskly home"><span class="brand-mark">✓</span><span>taskly<span class="brand-dot">.</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#tasks"><span class="nav-icon">▦</span> My tasks <span class="nav-count">05</span></a>
+        <a class="nav-link" href="#today"><span class="nav-icon">◷</span> Today</a>
+        <a class="nav-link" href="#upcoming"><span class="nav-icon">▣</span> Upcoming</a>
+      </nav>
+      <div class="sidebar-note"><div class="note-icon">✦</div><strong>Make today count.</strong><p>Small steps every day lead to big results.</p></div>
+      <div class="profile"><div class="avatar">M</div><div><strong>My Workspace</strong><small>Personal planner</small></div><span class="more">···</span></div>
+    </aside>
+
+    <main class="main-content" id="tasks">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> My tasks</div><div class="top-actions"><span class="today-pill">◷ &nbsp; Daily overview</span><div class="avatar small-avatar">M</div></div></header>
+      <section class="welcome"><div><p class="eyebrow">YOUR PERSONAL PRODUCTIVITY SPACE</p><h1>My Daily Tasks<span>.</span></h1><p class="subtitle">A little progress each day adds up to big results.</p></div><div class="date-card"><span class="date-icon">▦</span><div><small>PLANNING FOR</small><strong>January 2027</strong></div></div></section>
+      <section class="stats" aria-label="Task summary">
+        <article class="stat-card"><div class="stat-top"><span>Total tasks</span><span class="stat-icon purple">▤</span></div><strong>05</strong><small>Tasks in your list</small></article>
+        <article class="stat-card"><div class="stat-top"><span>In progress</span><span class="stat-icon blue">◷</span></div><strong>04</strong><small>Keep the momentum</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Completed</span><span class="stat-icon green">✓</span></div><strong>01</strong><small>Great work so far</small></article>
+      </section>
+      <section class="panel add-panel"><div class="section-heading"><div><h2>Create a task</h2><p>Capture what you need to get done.</p></div><span class="sparkle">✦</span></div>
+        <form class="task-form">
+          <label class="field task-field"><span>Task title</span><input type="text" placeholder="e.g. Prepare project presentation"></label>
+          <label class="field"><span>Due date</span><input type="date" value="2027-01-02"></label>
+          <label class="field"><span>Priority</span><select><option value="">Choose priority</option><option>Low</option><option selected>Medium</option><option>High</option></select></label>
+          <button class="add-button" type="button"><span>＋</span> Add task</button>
+        </form>
+      </section>
+      <section class="tasks-section"><div class="tasks-heading"><div><h2>My tasks</h2><p>Stay focused on what matters most.</p></div><div class="filters" aria-label="Task filters"><button class="filter active" type="button">All <b>05</b></button><button class="filter" type="button">Active</button><button class="filter" type="button">Completed</button></div></div>
+        <div class="task-list">
+          <article class="task-row"><input type="checkbox" aria-label="Complete HTML assignment"><div class="task-main"><strong>Complete HTML assignment</strong><small>Build the structure of the Todo application</small></div><span class="priority high">High</span><span class="due"><small>DUE DATE</small>02 Jan 2027</span><div class="task-actions"><button type="button" aria-label="Edit task">✎</button><button type="button" aria-label="Delete task">⌫</button></div></article>
+          <article class="task-row"><input type="checkbox" aria-label="Review CSS fundamentals"><div class="task-main"><strong>Review CSS fundamentals</strong><small>Practice layout, spacing and typography</small></div><span class="priority medium">Medium</span><span class="due"><small>DUE DATE</small>03 Jan 2027</span><div class="task-actions"><button type="button" aria-label="Edit task">✎</button><button type="button" aria-label="Delete task">⌫</button></div></article>
+          <article class="task-row completed"><input type="checkbox" checked aria-label="Learn HTML basics"><div class="task-main"><strong>Learn HTML basics</strong><small>Understand semantic page elements</small></div><span class="priority low">Low</span><span class="due"><small>COMPLETED</small>30 Dec 2026</span><div class="task-actions"><button type="button" aria-label="Edit task">✎</button><button type="button" aria-label="Delete task">⌫</button></div></article>
+          <article class="task-row"><input type="checkbox" aria-label="Practice JavaScript"><div class="task-main"><strong>Practice JavaScript</strong><small>Revise variables, functions and arrays</small></div><span class="priority high">High</span><span class="due"><small>DUE DATE</small>05 Jan 2027</span><div class="task-actions"><button type="button" aria-label="Edit task">✎</button><button type="button" aria-label="Delete task">⌫</button></div></article>
+          <article class="task-row"><input type="checkbox" aria-label="Create GitHub repository"><div class="task-main"><strong>Create GitHub repository</strong><small>Prepare the project for publishing</small></div><span class="priority medium">Medium</span><span class="due"><small>DUE DATE</small>06 Jan 2027</span><div class="task-actions"><button type="button" aria-label="Edit task">✎</button><button type="button" aria-label="Delete task">⌫</button></div></article>
+        </div>
+        <div class="list-footer"><span><i></i> Your tasks are looking organized.</span><span>Showing 5 tasks</span></div>
+      </section>
+      <footer>Made for better days <span>✦</span> &nbsp; My Daily Tasks</footer>
+    </main>
+  </div>
+</body>
+</html>
